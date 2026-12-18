@@ -91,7 +91,7 @@ If you don't want to write all that off-chain code yourself, you can just use th
 
 ## The Light Client
 
-The light client is a lightweight, universal JS/TS class that works in modern browsers and Node.js (26.13.1 or later). It is intended to be used in decentralized UIs.
+The light client is a lightweight, universal JS/TS class that works in modern browsers and Node.js (26.15.1 or later). It is intended to be used in decentralized UIs.
 
 The light client:
 - Collects and verifies all payload data for a single contract.
@@ -247,7 +247,7 @@ If you don't want to write your own seeder code, you can use the `Seeder` class 
 
 ### Requirements
 
-- Node.js v26.13.1 or later. The root `.nvmrc` selects v26.13.1 for development.
+- Node.js v26.15.1 or later. The root `.nvmrc` selects v26.15.1 for development.
 
 - An IPFS node. The easiest way is to install [IPFS Desktop](https://docs.ipfs.tech/install/ipfs-desktop/) and start it. Its default settings are fine.
 

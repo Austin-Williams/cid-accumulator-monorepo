@@ -12,8 +12,8 @@ The client creates and verifies CIDv1 DAG-CBOR blocks using Keccak-256 (multihas
 
 ## Requirements
 
-- **Light Client**: Works in both modern browsers and Node.js (26.13.1 or later).
-- **Seeder**: Requires Node.js (26.13.1 or later) and a running IPFS node (IPFS Desktop recommended).
+- **Light Client**: Works in both modern browsers and Node.js (26.15.1 or later).
+- **Seeder**: Requires Node.js (26.15.1 or later) and a running IPFS node (IPFS Desktop recommended).
 
 ## Installation
 
@@ -171,7 +171,7 @@ If you do not want to write your own seeder code, you can use the `Seeder` class
 
 ### Requirements
 
-- Node.js v26.13.1 or later. The root `.nvmrc` selects v26.13.1 for development.
+- Node.js v26.15.1 or later. The root `.nvmrc` selects v26.15.1 for development.
 - An IPFS node. The easiest way is to install [IPFS Desktop](https://docs.ipfs.tech/install/ipfs-desktop/) and start it. The default settings are fine.
 - An Ethereum node. Ideally, you would run your own node, but a **private** (API-key protected) RPC provider (such as Infura or Alchemy) also works, even on their free tiers. **Do not** use a free-tier **public** RPC for running a seeder.
 
